@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đang mở bài viết | Trường Tiểu học Lê Lợi – Xã Pơng Drang</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
+  </head>
+  <body style="font-family:system-ui,sans-serif;background:#f0fdf4;color:#065f46;padding:32px;text-align:center;">
+    <p>Đang chuyển tới nội dung bài viết trên Cổng thông tin Trường Tiểu học Lê Lợi – Xã Pơng Drang...</p>
+    <p><a href="/" style="color:#047857;font-weight:700;">Bấm vào đây nếu trình duyệt không tự chuyển hướng</a></p>
+    <script>
+      (function () {
+        var basePath = "/";
+        var pathname = window.location.pathname || '/';
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+
+        function safeRedirect(target) {
+          var current = pathname + search + hash;
+          if (!target || target === current) return;
+          try {
+            window.location.replace(target);
+          } catch (e) {
+            window.location.href = target;
+          }
+        }
+
+        // 1. Liên kết trang Open Graph tĩnh (/share/<slug>/<id>/ hoặc /truongthleloipongdrang/share/<slug>/<id>/)
+        var shareMatch = pathname.match(/(?:^|\/)share\/(tin-tuc|hoat-dong|thu-vien-anh|album-anh|tai-lieu)\/([^/?#]+)\/?$/i);
+        if (shareMatch && shareMatch[1] && shareMatch[2]) {
+          var slug = encodeURIComponent(shareMatch[1].toLowerCase());
+          var rawId = shareMatch[2];
+          try { rawId = decodeURIComponent(rawId); } catch (e) {}
+          var id = encodeURIComponent(rawId);
+          var extraParams = '';
+          if (search && search.length > 1) {
+            try {
+              var sp = new URLSearchParams(search);
+              sp.delete('loai');
+              sp.delete('id');
+              var rest = sp.toString();
+              if (rest) extraParams = '&' + rest;
+            } catch (e) {}
+          }
+          safeRedirect(basePath + '?loai=' + slug + '&id=' + id + extraParams + hash);
+          return;
+        }
+
+        // 2. Đường dẫn thư mục cũ /truongthleloipongdrang/... rơi vào 404 tại trang gốc '/'
+        if (basePath === '/' && /^\/truongthleloipongdrang(?:\/|$)/i.test(pathname)) {
+          var stripped = pathname.replace(/^\/truongthleloipongdrang/i, '') || '/';
+          var sectionFromLegacy = stripped.replace(/^\/+|\/+$/g, '').toLowerCase();
+          var allowedSections = ['trang-chu','gioi-thieu','ban-giam-hieu','doi-ngu','tin-tuc','hoat-dong','tuyen-sinh','tra-cuu','tai-lieu','thu-vien-anh','lien-he','tim-kiem'];
+          if (sectionFromLegacy && allowedSections.indexOf(sectionFromLegacy) !== -1 && !hash) {
+            safeRedirect('/' + search + '#' + sectionFromLegacy);
+            return;
+          }
+          safeRedirect('/' + search + hash);
+          return;
+        }
+
+        // 3. Đường dẫn chuyên mục trực tiếp không có dấu # (ví dụ /tin-tuc, /hoat-dong, /tra-cuu)
+        var relPath = pathname.indexOf(basePath) === 0 ? pathname.slice(basePath.length) : pathname.replace(/^\/+/, '');
+        var cleanSeg = relPath.replace(/^\/+|\/+$/g, '').toLowerCase();
+        var knownSections = ['trang-chu','gioi-thieu','ban-giam-hieu','doi-ngu','tin-tuc','hoat-dong','tuyen-sinh','tra-cuu','tai-lieu','thu-vien-anh','lien-he','tim-kiem'];
+        if (cleanSeg && knownSections.indexOf(cleanSeg) !== -1 && !hash) {
+          safeRedirect(basePath + search + '#' + cleanSeg);
+          return;
+        }
+
+        // 4. Dự phòng an toàn: về đúng basePath kèm nguyên query & hash (tránh mất ?loai=...&id=...)
+        if (pathname !== basePath) {
+          safeRedirect(basePath + search + hash);
+        }
+      })();
+    </script>
+  </body>
+</html>

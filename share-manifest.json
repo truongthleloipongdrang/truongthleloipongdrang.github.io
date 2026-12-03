@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-03T05:25:30.686Z",
+  "source": "firestore",
+  "firestoreStatus": "verified-complete",
+  "verifiedSources": [
+    "firestore:siteData/publicContent:ok(1)",
+    "firestore:newsItems:ok(3)",
+    "firestore:galleryItems:ok(3)",
+    "firestore:activityItems:ok(8)",
+    "firestore:documentItems:ok(12)"
+  ],
+  "failedSources": [],
+  "baseUrl": "https://truongthleloipongdrang.github.io/",
+  "count": 39,
+  "entries": {
+    "tin-tuc/news-1795769901126-cgou3l": {
+      "v": "a8c09f91",
+      "path": "share/tin-tuc/news-1795769901126-cgou3l/",
+      "imageSource": "cover"
+    },
+    "tin-tuc/news-1796208381469-kqsbbo": {
+      "v": "657d67f6",
+      "path": "share/tin-tuc/news-1796208381469-kqsbbo/",
+      "imageSource": "cover"
+    },
+    "tin-tuc/news-1796209536146-ccuhhl": {
+      "v": "5205a97f",
+      "path": "share/tin-tuc/news-1796209536146-ccuhhl/",
+      "imageSource": "cover"
+    },
+    "tin-tuc/news-1794226562651": {
+      "v": "f02c7c18",
+      "path": "share/tin-tuc/news-1794226562651/",
+      "imageSource": "cover"
+    },
+    "tin-tuc/news-1": {
+      "v": "4ff2f9f2",
+      "path": "share/tin-tuc/news-1/",
+      "imageSource": "cover"
+    },
+    "tin-tuc/news-2": {
+      "v": "45e9c752",
+      "path": "share/tin-tuc/news-2/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1795769282035-32vr96": {
+      "v": "c6582a24",
+      "path": "share/hoat-dong/act-1795769282035-32vr96/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1795769895648-573b5b": {
+      "v": "e79f6d41",
+      "path": "share/hoat-dong/act-1795769895648-573b5b/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1795954984366-xyq3lh": {
+      "v": "1e55ce63",
+      "path": "share/hoat-dong/act-1795954984366-xyq3lh/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1795955722597-oscnus": {
+      "v": "6829c4cc",
+      "path": "share/hoat-dong/act-1795955722597-oscnus/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1795956877273-yym705": {
+      "v": "8600cae8",
+      "path": "share/hoat-dong/act-1795956877273-yym705/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1796033760089-z8fqg1": {
+      "v": "9fef87ba",
+      "path": "share/hoat-dong/act-1796033760089-z8fqg1/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1796109221163-3v0jl4": {
+      "v": "1298fb9d",
+      "path": "share/hoat-dong/act-1796109221163-3v0jl4/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1796110318043-wspai1": {
+      "v": "6774ecaa",
+      "path": "share/hoat-dong/act-1796110318043-wspai1/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1796091067656": {
+      "v": "b8911eaf",
+      "path": "share/hoat-dong/act-1796091067656/",
+      "imageSource": "cover"
+    },
+    "thu-vien-anh/gal-1795769510057-zq4962": {
+      "v": "fb77fd88",
+      "path": "share/thu-vien-anh/gal-1795769510057-zq4962/",
+      "imageSource": "cover"
+    },
+    "thu-vien-anh/gal-1795769634640-tgxchm": {
+      "v": "57e4df0a",
+      "path": "share/thu-vien-anh/gal-1795769634640-tgxchm/",
+      "imageSource": "cover"
+    },
+    "thu-vien-anh/gal-1": {
+      "v": "88028813",
+      "path": "share/thu-vien-anh/gal-1/",
+      "imageSource": "cover"
+    },
+    "thu-vien-anh/gal-5": {
+      "v": "4cb6280b",
+      "path": "share/thu-vien-anh/gal-5/",
+      "imageSource": "cover"
+    },
+    "album-anh/alb-1795769871311-55ke1f": {
+      "v": "3dc84141",
+      "path": "share/album-anh/alb-1795769871311-55ke1f/",
+      "imageSource": "cover"
+    },
+    "album-anh/alb-1795790508732": {
+      "v": "991a438f",
+      "path": "share/album-anh/alb-1795790508732/",
+      "imageSource": "cover"
+    },
+    "tai-lieu/doc-1795765512130-190eck": {
+      "v": "f9ce66c1",
+      "path": "share/tai-lieu/doc-1795765512130-190eck/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795765644020-7b8n9y": {
+      "v": "ea787653",
+      "path": "share/tai-lieu/doc-1795765644020-7b8n9y/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795769371271-p2jf8x": {
+      "v": "1b2162f7",
+      "path": "share/tai-lieu/doc-1795769371271-p2jf8x/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795769400694-9lbcad": {
+      "v": "f2fa42a1",
+      "path": "share/tai-lieu/doc-1795769400694-9lbcad/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795770355031-l7p9eo": {
+      "v": "ce8cd40d",
+      "path": "share/tai-lieu/doc-1795770355031-l7p9eo/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795770450729-6gn3mr": {
+      "v": "573d2a51",
+      "path": "share/tai-lieu/doc-1795770450729-6gn3mr/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795830135521-9gyar4": {
+      "v": "adf2a073",
+      "path": "share/tai-lieu/doc-1795830135521-9gyar4/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795832137840-1vi3qa": {
+      "v": "7de3514f",
+      "path": "share/tai-lieu/doc-1795832137840-1vi3qa/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795835695112-zzwycc": {
+      "v": "b62b8c06",
+      "path": "share/tai-lieu/doc-1795835695112-zzwycc/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1795992398078-i867ft": {
+      "v": "ba57b70f",
+      "path": "share/tai-lieu/doc-1795992398078-i867ft/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1796257917904-xx1eq3": {
+      "v": "642c7ba2",
+      "path": "share/tai-lieu/doc-1796257917904-xx1eq3/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1796259371689-osvoyu": {
+      "v": "e1a6a59a",
+      "path": "share/tai-lieu/doc-1796259371689-osvoyu/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-1": {
+      "v": "42755970",
+      "path": "share/tai-lieu/doc-1/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-2": {
+      "v": "5d4d71b8",
+      "path": "share/tai-lieu/doc-2/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-3": {
+      "v": "6dc9c72a",
+      "path": "share/tai-lieu/doc-3/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-4": {
+      "v": "4dba4095",
+      "path": "share/tai-lieu/doc-4/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-5": {
+      "v": "3f20b4ce",
+      "path": "share/tai-lieu/doc-5/",
+      "imageSource": "school-default"
+    },
+    "tai-lieu/doc-6": {
+      "v": "c863d988",
+      "path": "share/tai-lieu/doc-6/",
+      "imageSource": "school-default"
+    }
+  }
+}
