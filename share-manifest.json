@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T01:01:06.876Z",
+  "generatedAt": "2026-12-05T10:48:31.747Z",
   "source": "firestore",
   "firestoreStatus": "verified-complete",
   "verifiedSources": [
     "firestore:siteData/publicContent:ok(1)",
     "firestore:newsItems:ok(3)",
-    "firestore:activityItems:ok(8)",
     "firestore:galleryItems:ok(3)",
+    "firestore:activityItems:ok(8)",
     "firestore:documentItems:ok(12)"
   ],
   "failedSources": [],
