@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T18:58:11.516Z",
+  "generatedAt": "2026-12-17T01:26:04.072Z",
   "source": "firestore",
   "firestoreStatus": "verified-complete",
   "verifiedSources": [
     "firestore:siteData/publicContent:ok(1)",
-    "firestore:galleryItems:ok(3)",
     "firestore:newsItems:ok(3)",
-    "firestore:activityItems:ok(8)",
-    "firestore:documentItems:ok(12)"
+    "firestore:activityItems:ok(9)",
+    "firestore:documentItems:ok(12)",
+    "firestore:galleryItems:ok(3)"
   ],
   "failedSources": [],
   "baseUrl": "https://truongthleloipongdrang.github.io/",
-  "count": 39,
+  "count": 40,
   "entries": {
     "tin-tuc/news-1795769901126-cgou3l": {
       "v": "a8c09f91",
@@ -82,6 +82,11 @@
     "hoat-dong/act-1796110318043-wspai1": {
       "v": "6774ecaa",
       "path": "share/hoat-dong/act-1796110318043-wspai1/",
+      "imageSource": "cover"
+    },
+    "hoat-dong/act-1797469303496-nlbtdw": {
+      "v": "8700f627",
+      "path": "share/hoat-dong/act-1797469303496-nlbtdw/",
       "imageSource": "cover"
     },
     "hoat-dong/act-1796091067656": {
