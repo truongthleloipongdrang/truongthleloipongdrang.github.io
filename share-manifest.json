@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T06:46:06.470Z",
+  "generatedAt": "2026-12-28T19:08:20.505Z",
   "source": "firestore",
   "firestoreStatus": "verified-complete",
   "verifiedSources": [
     "firestore:siteData/publicContent:ok(1)",
     "firestore:newsItems:ok(3)",
     "firestore:documentItems:ok(12)",
-    "firestore:activityItems:ok(9)",
-    "firestore:galleryItems:ok(3)"
+    "firestore:galleryItems:ok(3)",
+    "firestore:activityItems:ok(9)"
   ],
   "failedSources": [],
   "baseUrl": "https://truongthleloipongdrang.github.io/",
